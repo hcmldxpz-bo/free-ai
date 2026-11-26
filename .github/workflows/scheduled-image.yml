@@ -13,11 +13,17 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: scheduled-image
+  cancel-in-progress: false
+
 jobs:
   image:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Generate
         env:
           PROMPT: ${{ github.event.inputs.prompt }}
@@ -30,9 +36,14 @@ jobs:
           mv image.jpg "out/pollinations-${{ github.run_number }}.jpg"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add out/ || true
-          git diff --staged --quiet || git commit -m "image: scheduled pollinations render"
-          git push || echo "::warning::push failed"
+          git add -A out/
+          if git diff --staged --quiet; then
+            echo "无变化，跳过提交"
+          else
+            git commit -m "image: scheduled pollinations render"
+          fi
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
       - name: Artifact
         uses: actions/upload-artifact@v4
         with:
