@@ -52,7 +52,7 @@ def main():
         # 没配 OpenRouter key 就退到 Pollinations 文本接口（同样免 Key）
         try:
             text = pollinations_summary(prompt)
-            out += ["## AI 摘要", "", text, "", "---", "", "## 原始清单", "", body]
+            out += ["## AI 摘要", "", "> 摘要引擎：Pollinations 文本接口（免 Key）", "", text, "", "---", "", "## 原始清单", "", body]
             open("digest.md", "w", encoding="utf-8").write("\n".join(out))
             open("ai-section.md", "w", encoding="utf-8").write(body)
             return 0
