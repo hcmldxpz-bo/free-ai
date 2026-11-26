@@ -1,0 +1,40 @@
+name: Scheduled Image (Pollinations free)
+
+on:
+  schedule:
+    - cron: "0 22 * * *"
+  workflow_dispatch:
+    inputs:
+      prompt:
+        description: prompt
+        required: false
+        default: "a red panda astronaut riding a rocket, cinematic, highly detailed"
+
+permissions:
+  contents: write
+
+jobs:
+  image:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate
+        env:
+          PROMPT: ${{ github.event.inputs.prompt }}
+          SEED: ${{ github.run_number }}
+          OUT: image.jpg
+        run: python scripts/make_image.py
+      - name: Commit
+        run: |
+          mkdir -p out
+          mv image.jpg "out/pollinations-${{ github.run_number }}.jpg"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add out/ || true
+          git diff --staged --quiet || git commit -m "image: scheduled pollinations render"
+          git push || echo "::warning::push failed"
+      - name: Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: image-${{ github.run_id }}
+          path: out/
