@@ -1,50 +1,41 @@
 # 免费 AI 服务每日汇总
 
-日期：2026-11-26
+日期：2026-11-27
 清单条目数：22
 
 ## AI 摘要
 
 > 摘要引擎：OpenRouter 免费模型
 
-根据 free-for-dev 仓库中提供的清单，以下是针对普通开发者当前可用情况、免费额度关键点以及推荐上手命令/链接的分析：
+根据提供的文本，以下是关于 free-for-dev Generative AI 板块免费服务清单的筛选与分析：
 
 ### 1) 普通开发者今天就能用起来的条目
-以下条目均无需信用卡即可直接注册使用，或有明确的免费额度可用：
+以下服务无需等待漫长审核或积累特定资格，即可直接开始使用（大多数无需信用卡，或仅需注册即可）：
 
-*   **Arize AX**：提供免费观测和评估服务，包含无限用户、Eval、25k spans 及 1GB 数据摄入/月。
-*   **Braintrust**：提供最高 1,000 条/周的私有 Eval 行。
-*   **evalship**：私有仓库免费 2 用户，月度 5,000 事件；公共仓库免费。
-*   **Future AGI**：开源平台，免费额度包括 50GB 存储、2K Eval 积分/月、100K AI网关请求/月等。
-*   **Langfuse**：开源平台，免费永久方案每月 50k observations，功能全。
-*   **LangWatch**：开源平台，免费方案每月 1k traces，包含所有平台功能。
-*   **Latitude**：开源平台，免费 Starter 方案每月 20k credits，30天数据保留，无限座位。
-*   **OpenRouter**：提供多种免费 AI 模型（如 DeepSeek R1, V3, Llama 等），有速率限制。
-*   **Pollinations.AI**：免费图像生成 AI，无需注册或 API key。
-*   **Portkey**：AI 网关，每月免费发送并记录 10,000 次请求。
-*   **Respan**：LLM 观测和网关，免费方案每月 100k logs，1k scores，无需信用卡。
-*   **telemetry.dev**：AI/LLM 观测服务，免费方案每月 10k spans，7天保留，无需信用卡。
+*   **OpenRouter**：提供多种免费 AI 模型（如 DeepSeek R1, V3, Llama 等），即刻可用。
+*   **Pollinations.AI**：免费图像生成 AI，无需注册或 API key，直接可用。
+*   **telemetry.dev**：基于 OpenTelemetry 的 AI/LLM 观测平台，免费计划即刻开通。
+*   **Portkey**：AI 网关与观测套件，每月免费发送 10,000 个请求，无需信用卡。
+*   **Braintrust**：提供最多 1,000 条私有评估行/周的免费计划，注册即用。
 
 ### 2) 每条一句话说明免费额度的关键点
 
-*   **Arize AX**：免费额度包含 25k spans/月、1GB 摄入/月及 15 天留存，无需信用卡即可注册。
-*   **Braintrust**：免费每周最高 1,000 条私有 Eval 行记录。
-*   **evalship**：免费额度为 1 个私有仓库（2 用户）/月 5,000 事件及 30 天历史记录，公开仓库免费无限。
-*   **Future AGI**：免费方案每月包含 50GB 存储、2,000 Eval 积分、100,000 AI 网关请求及 1,000,000 文本代理模拟 token。
-*   **Langfuse**：免费永久方案每月提供 50,000 次 observations，且包含所有平台功能。
-*   **LangWatch**：免费方案每月 1,000 traces，并提供 1 个 DSPy optimizer，所有平台功能均可用。
-*   **Latitude**：免费 Starter 方案每月 20,000 credits，支持 30 天数据保留和无限座位。
-*   **OpenRouter**：提供 DeepSeek、Llama 等免费模型，但需注意受速率限制约束。
-*   **Pollinations.AI**：完全免费且无需注册或 API key，直接可用于图像生成。
-*   **Portkey**：每月免费送达并记录 10,000 次请求。
-*   **Resplan**：免费方案每月包含 100,000 logs、1,000 scores、5 个数据集、2 个 evaluator 及 10 个 prompts，无需信用卡。
-*   **telemetry.dev**：免费方案每月 10,000 spans，保留 7 天，支持 1 项目和 2 座位，无需信用卡。
+*   **OpenRouter**：提供 DeepSeek R1、V3 等多种免费模型，但需注意受速率限制。
+*   **Pollinations.AI**：完全免费的图像生成服务，无需注册或 API key 即可直接使用。
+*   **telemetry.dev**：免费计划每月包含 10,000 个 spans，保留 7 天数据，支持 1 项目和 2 位成员，无需信用卡。
+*   **Portkey**：免费额度每月可发送 10,000 个请求，提供观测与 AI 网关功能，无需信用卡。
+*   **Braintrust**：免费计划每周提供最多 1,000 条私有评估行，适用于 evals、prompt playground 与数据管理。
 
-### 3) 挑 3 个最值得马上试的，各写一句上手命令或链接
+### 3) 挑 3 个最值得马上试的服务
 
-*   **Pollinations.AI**：无需注册即可直接使用，访问 [https://pollinations.ai/](https://pollinations.ai/) 即可体验免费图像生成。
-*   **Portkey**：可通过其平台每月免费记录 10,000 次请求，访问 [https://portkey.ai/](https://portkey.ai/) 进行注册和使用。
-*   **telemetry.dev**：免费方案每月提供 10,000 spans，无需信用卡即可开始，可访问 [https://telemetry.dev/](https://telemetry.dev/) 了解更多并开始使用。
+**1. OpenRouter**
+*   **一句话上手**：通过官方网址直接访问，在 "free" 标签下选择 DeepSeek R1 或 Llama 等模型，使用 OpenAI 兼容的格式（如 `openai/api_key`）即可直接调用，无需注册复杂账户即可体验多种主流模型。
+
+**2. Pollinations.AI**
+*   **一句话上手**：访问 https://pollinations.ai/ 无需注册即可使用免费图像生成 API，或将其集成到现有网站/工作流中，适合快速生成视觉内容而无需担心费用或 key 管理。
+
+**3. telemetry.dev**
+*   **一句话上手**：注册后使用其 TypeScript SDK 或直接通过 HTTP 发送 OpenTelemetry 协议（OTLP），即可免费追踪每月 10,000 次 model calls，查看 tokens、cost、latency 与 errors，特别适合接入现有 LLM 应用进行基础监控。
 
 ---
 
