@@ -1,59 +1,74 @@
 # 免费 AI 服务每日汇总
 
-日期：2026-11-29
+日期：2026-11-30
 清单条目数：22
 
 ## AI 摘要
 
 > 摘要引擎：OpenRouter 免费模型
 
-以下基于您提供的文档片段，对 free-for-dev "Generative AI" 板块进行筛选与整理：
+以下是根据 Free-for-dev 仓库“Generative AI”板块筛选的免费服务清单，重点筛选了普通开发者今天即可使用的服务，并给出了关键点说明及上手建议。
 
-### 1. 普通开发者今天即可使用的条目
-以下条目均为免费服务，且无需漫长的审批或等待名额即可直接使用（注：部分需自行注册账号，但无需信用卡即时开通）：
-
-*   **OpenRouter**
-*   **Pollinations.AI**
-*   **Braintrust**
-*   **Respan**
-*   **telemetry.dev**
-*   **Future AGI**
+### 1. 普通开发者今天就能用起来的条目
+以下服务均可立即注册使用，无需等待漫长的审核或特定资格：
 *   **Langfuse**
-*   **LangWatch**
-*   **Latitude**
-*   **Maxim**
-*   **Comet Opik**
+*   **OpenRouter**
+*   **Portkey**
+*   **Pollinations.AI**
+*   **telemetry.dev**
+*   **Respan**
+*   **Future AGI**
+*   **Gonka Broker**
+*   **Braintrust**
 *   **evalship**
-*   **Arize AX**
 
-### 2. 免费额度关键点一览 (每条一句)
+### 2. 免费额度关键点一览
 
-*   **OpenRouter**：提供各类免费模型（如 DeepSeek R1, V3, Llama），但需遵守每个模型的速率限制。
-*   **Pollinations.AI**：免费图像生成 API，无需注册或 API Key，支持网站/工作流集成。
-*   **Braintrust**：免费计划每周最高 1,000 条私有评估行。
-*   **Resplan**：免费计划每月包含 100,000 条日志，无需信用卡。
-*   **telemetry.dev**：免费计划每月 10,000 条跨度，保留 7 天，1 项目，2 位坐席。
-*   **Future AGI**：免费层级提供 2,000 条评估积分/月，以及 100K AI 网关请求/月。
-*   **Langfuse**：免费永久计划每月 50,000 条观测记录，包含所有平台功能。
-*   **LangWatch**：免费计划每月 1,000 条跟踪，并提供 1 个 DSPy 优化器。
-*   **Latitude**：免费星级每月 20,000 积分，保留 30 天数据，无限制席位。
-*   **Maxim**：免费层级每月 10,000 条日志，提供 Prompt Playground 和模拟功能。
-*   **Comet Opik**：开源平台，免费用于评估、测试和部署 LLM 应用。
-*   **evalship**：免费计划支持 1 私有仓库 2 位用户，每月 5,000 次事件，30 天历史记录。
+| 服务名 | 关键免费额度点 |
+| :--- | :--- |
+| **Langfuse** | 50K observability events/月，永久免费，无卡限制。 |
+| **OpenRouter** | 可使用 DeepSeek R1、Llama 等免费模型，有速率限制。 |
+| **Portkey** | 10,000 requests/月，无卡限制。 |
+| **Pollinations.AI** | 免费图像生成 API，无签名/密钥要求。 |
+| **telemetry.dev** | 10,000 spans/月，7天留存，无卡限制。 |
+| **Respan** | 100,000 logs/月，5 datasets，无卡限制。 |
+| **Future AGI** | 2K eval credits/月，50GB存储，100K AI-gateway requests，无卡限制。 |
+| **Gonka Broker** | 1M+ 免费 tokens/月，OpenAI 兼容接口。 |
+| **Braintrust** | 1,000 private eval rows/周。 |
+| **evalship** | 1 私有仓库/2用户，5,000 events/月，公有仓库无限制。 |
 
 ### 3. 最值得马上试的 3 个服务
 
-**1. OpenRouter**
-*   **一句话上手**：访问 https://openrouter.ai/models?q=free 并选择 `deepseek/r1:free` 或 `meta-llama/llama-3.1-8b:free` 开始调用。
-*   **理由**：无需注册即可直接访问多种主流免费模型（如 DeepSeek、Llama），是体验不同LLM能力的最快途径。
+#### ① Langfuse（最佳全局观测平台）
+**一句话说明**：免费永久额度 50K events/月，无需信用卡，功能齐全，适合追踪和调试任何 LLM 应用。
+**上手命令/链接**：
+```bash
+# 快速启动 Langfuse 服务 (Docker)
+docker run -p 3000:3000 -p 5432:5432 ghcr.io/langfuse/langfuse:latest
+```
+访问 http://localhost:3000 开始记录你的第一个 LLM 链路。
 
-**2. Pollinations.AI**
-*   **一句话上手**：直接访问 https://pollinations.ai/ 即可使用免费图像生成 API，无需注册即可体验。
-*   **理由**：提供即用即走的免费图像生成服务，无需配置 API Key，非常适合快速原型验证或图片需求。
+#### ② OpenRouter（最佳免费模型入口）
+**一句话说明**：免费提供 DeepSeek R1、Llama 等开源模型的统一 API，无需注册多个账号，直接通过现有的 OpenAI 格式调用。
+**上手命令/链接**：
+```bash
+# 使用 curl 调用免费的 DeepSeek R1 模型
+curl -X POST https://openrouter.ai/api/v1/chat/completions \
+  -H "Authorization: Bearer sk-or-" \
+  -H "Content-Type: application/json" \
+  -d '{"model":"deepseek/r1:free","messages":[{"role":"user","content":"说一个关于编程的笑话"}]}'
+```
+网址：https://openrouter.ai/models?q=free
 
-**3. Respan**
-*   **一句话上手**：注册后即可使用其统一格式接入 200+ 模型，每月免费额度 100,000 条日志，可直接在现有工具中集成。
-*   **理由**：作为一个观测和网关工具，免额度较高（10万日志），且无需信用卡，便于对多模型进行监控和调试。
+#### ③ Portkey（最佳请求控制与日志）
+**一句话说明**：免费配额 10,000 requests/月，提供 AI Gateway 功能，可以统一管理不同厂商的 API Key，并记录请求日志便于后续分析。
+**上手命令/链接**：
+```bash
+# 示例：通过 Portkey 统一调用 OpenAI (免费额度计入月度配额)
+export PORTKEY_API_KEY="sk-..." # 注册后获得的密钥
+# 使用 Portkey SDK 或直接通过其 Gateway URL 转发请求
+```
+网址：https://portkey.ai/ (注册后可在 Dashboard 查看 Quickstart)
 
 ---
 
