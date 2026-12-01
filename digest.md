@@ -1,74 +1,58 @@
 # 免费 AI 服务每日汇总
 
-日期：2026-11-30
+日期：2026-12-01
 清单条目数：22
 
 ## AI 摘要
 
 > 摘要引擎：OpenRouter 免费模型
 
-以下是根据 Free-for-dev 仓库“Generative AI”板块筛选的免费服务清单，重点筛选了普通开发者今天即可使用的服务，并给出了关键点说明及上手建议。
+以下基于提供的清单，从“普通开发者今天即可使用”“免费额度关键点”“最值得尝试的3个服务及上手命令/链接”三个方面回答：
 
 ### 1. 普通开发者今天就能用起来的条目
-以下服务均可立即注册使用，无需等待漫长的审核或特定资格：
-*   **Langfuse**
-*   **OpenRouter**
-*   **Portkey**
-*   **Pollinations.AI**
-*   **telemetry.dev**
-*   **Respan**
-*   **Future AGI**
-*   **Gonka Broker**
-*   **Braintrust**
-*   **evalship**
+以下标有“Free forever plan/plan”、明确“无需信用卡”且无高额准入门槛的条目：
+- **Braintrust** - 免费eval rows/week
+- **Comet Opik** - 开源，无信用卡门槛
+- **evalship** - 公共仓库免费，私有仓库有额度
+- **Future AGI** - 开源，免费额度足够
+- **Langfuse** - Free forever plan，所有功能均可用
+- **LangWatch** - Free plan 包含所有功能
+- **Latitude** - Free Starter plan
+- **OpenRouter** - 可直接使用的免费模型
+- **Pollinations.AI** - 无需注册，直接使用
+- **Portkey** - 免费每月10,000 requests
+- **Respan** - Free plan 包含基础指标，无需信用卡
+- **telemetry.dev** - Free plan 10,000 spans/month，无信用卡
 
-### 2. 免费额度关键点一览
+### 2. 每条一句话说明免费额度的关键点
+- **Arize AX**：免费每月25k spans、1GB ingestion，保留15天，无需信用卡。
+- **Braintrust**：免费每周最多1,000条私有eval rows。
+- **Clair**：学生专属免费，专业套件免费试用。
+- **Comet Opik**：开源免费，可覆盖dev到production全生命周期。
+- **evalship**：免费私有仓库限2用户，每月5,000 events，公共仓库无限制。
+- **Future AGI**：免费送50GB存储、2K eval credits/月、100K AI-gateway requests，支持BYOK LLM-as-judge。
+- **Gonka Broker**：每月1M+免费 tokens，兼容OpenAI格式，易于集成。
+- **Langfuse**：Free forever计划，每月50k observations，功能全。
+- **LangWatch**：Free plan每月1k traces，包含DSPy组件用于微调。
+- **Latitude**：Free Starter每月20K credits，保留30天数据，无限seat。
+- **Lumenfall.ai**：平台免费使用，FLUX.1 [schnell] FP8模型免费永久，无订阅费。
+- **Maxim**：免费每月10k logs，提供prompt playground与 simulations，支持BYOK。
+- **Mediaworkbench.ai**：免费送100,000 words，覆盖Azure OpenAI、DeepSeek、Google Gemini。
+- **onomeo**：35模型完全免费，每用户60 requests/5小时，池化配额450/5小时；每日check-in可用大模型。
+- **OpenRouter**：提供DeepSeek R1、V3、Llama等免费模型，有速率限制。
+- **Pollinations.AI**：无需注册/API keys的免费图像生成，可直接集成。
+- **Portkey**：免费每月10,000 requests，提供observability套件与AI gateway。
+- **ReportGPT**：平台免费，但需用户自带API key。
+- **Respan**：免费每月100,000 logs、1,000 scores，无需信用卡。
+- **telemetry.dev**：免费每月10,000 spans，保留7天，1 project & 2 seats，无信用卡。
 
-| 服务名 | 关键免费额度点 |
-| :--- | :--- |
-| **Langfuse** | 50K observability events/月，永久免费，无卡限制。 |
-| **OpenRouter** | 可使用 DeepSeek R1、Llama 等免费模型，有速率限制。 |
-| **Portkey** | 10,000 requests/月，无卡限制。 |
-| **Pollinations.AI** | 免费图像生成 API，无签名/密钥要求。 |
-| **telemetry.dev** | 10,000 spans/月，7天留存，无卡限制。 |
-| **Respan** | 100,000 logs/月，5 datasets，无卡限制。 |
-| **Future AGI** | 2K eval credits/月，50GB存储，100K AI-gateway requests，无卡限制。 |
-| **Gonka Broker** | 1M+ 免费 tokens/月，OpenAI 兼容接口。 |
-| **Braintrust** | 1,000 private eval rows/周。 |
-| **evalship** | 1 私有仓库/2用户，5,000 events/月，公有仓库无限制。 |
-
-### 3. 最值得马上试的 3 个服务
-
-#### ① Langfuse（最佳全局观测平台）
-**一句话说明**：免费永久额度 50K events/月，无需信用卡，功能齐全，适合追踪和调试任何 LLM 应用。
-**上手命令/链接**：
-```bash
-# 快速启动 Langfuse 服务 (Docker)
-docker run -p 3000:3000 -p 5432:5432 ghcr.io/langfuse/langfuse:latest
-```
-访问 http://localhost:3000 开始记录你的第一个 LLM 链路。
-
-#### ② OpenRouter（最佳免费模型入口）
-**一句话说明**：免费提供 DeepSeek R1、Llama 等开源模型的统一 API，无需注册多个账号，直接通过现有的 OpenAI 格式调用。
-**上手命令/链接**：
-```bash
-# 使用 curl 调用免费的 DeepSeek R1 模型
-curl -X POST https://openrouter.ai/api/v1/chat/completions \
-  -H "Authorization: Bearer sk-or-" \
-  -H "Content-Type: application/json" \
-  -d '{"model":"deepseek/r1:free","messages":[{"role":"user","content":"说一个关于编程的笑话"}]}'
-```
-网址：https://openrouter.ai/models?q=free
-
-#### ③ Portkey（最佳请求控制与日志）
-**一句话说明**：免费配额 10,000 requests/月，提供 AI Gateway 功能，可以统一管理不同厂商的 API Key，并记录请求日志便于后续分析。
-**上手命令/链接**：
-```bash
-# 示例：通过 Portkey 统一调用 OpenAI (免费额度计入月度配额)
-export PORTKEY_API_KEY="sk-..." # 注册后获得的密钥
-# 使用 Portkey SDK 或直接通过其 Gateway URL 转发请求
-```
-网址：https://portkey.ai/ (注册后可在 Dashboard 查看 Quickstart)
+### 3. 挑 3 个最值得马上试的，各写一句上手命令或链接
+- **Future AGI**（开源+额度高，适合快速搭建评测平台）：
+  推荐链接：https://futureagi.com — 免费即得 100K AI-gateway requests/月，可直接使用 `future-agi` 项目的 tracing 与 eval 功能进行 LLM 应用的观测。
+- **Portkey**（请求量大，即拿即用）：
+  推荐链接：https://portkey.ai/ — 免费每月 10,000 requests，可通过 `import portkey_ai` 快速接入多模型并统一日志记录，无需申请多个 API key。
+- **OpenRouter**（直接体验免费模型，无需注册即用）：
+  推荐链接：https://openrouter.ai/models?q=free — 直接在页面或代码中使用 `openrouter.ai` 提供的 DeepSeek R1、Llama 等免费模型，无需信用卡即可体验最新的开源模型能力。
 
 ---
 
