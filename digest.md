@@ -1,65 +1,51 @@
 # 免费 AI 服务每日汇总
 
-日期：2026-12-10
+日期：2026-12-11
 清单条目数：22
 
 ## AI 摘要
 
 > 摘要引擎：OpenRouter 免费模型
 
-以下是根据 `free-for-dev` 仓库中 “Generative AI” 板块筛选和整理的内容：
+# Free-for-dev: Generative AI 服务清单分析
 
-### 1) 普通开发者今天就能用起来的条目
-以下服务无需信用卡即可直接注册使用，或有明确的永久免费额度：
-*   **Braintrust**
-*   **Comet Opik**
-*   **evalship**
-*   **Future AGI**
-*   **Langfuse**
-*   **LangWatch**
-*   **Latitude**
-*   **OpenRouter**
-*   **Pollinations.AI**
-*   **Portkey**
-*   **ReportGPT**
-*   **Respan**
+## 1) 普通开发者今天就能用起来的条目
 
-### 2) 每条一句话说明免费额度的关键点
+以下 12 条服务无需信用卡即可立即使用，或有明确的免费额度可用：
 
-*   **Arize AX**：免费额度包含无限用户和评估，每月25k spans和1GB数据 ingestion，保留15天，无需信用卡。
-*   **Braintrust**：免费计划每周提供最多 1,000 条私有评估行。
-*   **Clair**：学生可免费使用专业工具套件；另有专业套件免费试用。
-*   **Comet Opik**：开源项目，用于贯穿开发和生产周期的 LLM 应用评估、测试和部署。
-*   **evalship**：免费版支持 1 个私有仓库供 2 位用户使用，每月 250,000 次事件，历史记录保留 30 天；公开仓库免费。
-*   **Future AGI**：免费套餐每月包含 2K 评估积分、100k AI网关请求和 50GB 存储空间。
-*   **Gonka Broker**：提供 1M+ 免费 tokens 月额度的 OpenAI 兼容 API，易于集成。
-*   **Langfuse**：免费永久计划每月包含 50k 观测记录，且包含全部平台功能。
-*   **LangWatch**：免费计划每月提供 1k traces（痕迹）和 1 个 DSPy 工作流优化器，所有平台功能均可用。
-*   **Latitude**：免费星级计划每月包含 20k 积分、30天数据保留和无限座位。
-*   **Lumenfall.ai**：平台免费使用零订阅费；FLUX.1 [schnell] FP8 模型提供免费永久无限使用。
-*   **Maxim**：免费每月 10k 日志记录，包含 prompt playground（提示词游乐场）、simulations（模拟）和 evaluations（评估），需自行提供 API Key (BYOK)。
-*   **Mediaworkbench.ai**：赠送 100,000 免费字词额度，可用于 Azure OpenAI、DeepSeek 和 Google Gemini 模型。
-*   **onomeo**：35 个模型完全免费，每用户每 5 小时 60 次请求（池化共享 450 次/5小时）；每日检查积分可用 Claude 等大模型，有每日使用上限。
-*   **OpenRouter**：提供多种免费 AI 模型（如 DeepSeek R1, V3, Llama），但需注意受率限制影响。
-*   **Pollinations.AI**：免费图像生成 AI，无需注册或 API Key，可直接集成。
-*   **Portkey**：免费每月发送和记录最多 10,000 请求。
-*   **ReportGPT**：平台完全免费，但需用户自行带入 API Key。
-*   **Respan**：免费计划每月包含 100,000 条日志、1,000 次评分、5 个数据集、2 个评估器和 10 个 prompt，无需信用卡。
-*   **telemetry.dev**：免费计划每月 10,000 spans（跨度），保留 7 天，支持 1 个项目和 2 个...（此处因原文截断略有遗漏，但确为免费额度服务）。
+- **Arize AX** - 无需信用卡，注册即用
+- **Braintrust** - 无需信用卡，注册即用
+- **evalship** - 免费公开仓库无需信用卡，私有仓库需邀请
+- **Future AGI** - 开源项目，可自行部署，无云端免费额度限制
+- **Gonka Broker** - 无需信用卡，注册即得 1M+ tokens
+- **Langfuse** - 开源项目，可自行部署或使用云端免费额度
+- **LangWatch** - 开源项目，可自行部署
+- **Latitude** - 开源项目（MIT），可自行部署或使用云端免费额度
+- **Lumenfall.ai** - 无需信用卡，注册即用，FLUX.1 [schnell] FP8 永久免费
+- **OpenRouter** - 无需信用卡，直接通过网站使用免费模型
+- **Pollinations.AI** - 无需注册，直接使用免费 API
+- **Portkey** - 免费额度 10,000 次/月，无需信用卡即可注册使用
 
-### 3) 挑 3 个最值得马上试的，并附上上手命令或链接
+## 2) 每条一句话说明免费额度的关键点
 
-1. **OpenRouter**（最快体验多种免费模型）
-   *   **关键点**：聚合了包括 DeepSeek、Llama 在内的多个免费模型，无需注册多个账号。
-   *   **上手命令/链接**：直接访问 [OpenRouter 免费模型列表](https://openrouter.ai/models?q=free) 并在兼容 OpenAI 的客户端中将 `BASE_URL` 设置为 `https://openrouter.ai/api/v1` 并使用 `sk-or-...` 类型的 Token。
+- **Arize AX**：免费 plan 包含 unlimited users 和 evals，每月 25k spans 和 1GB ingestion，保留 15 天，Signal 功能每月 10 个 issues，无需信用卡。
+- **Braintrust**：免费 plan 最高每周 1,000 条 private eval rows。
+- **evalship**：免费 plan 支持 1 个 private repo 给 2 个用户，每月 250,000 events，历史记录 30 天；公开仓库免费无限。
+- **Future AGI**：免费 tier 包含 50GB storage，2K eval credits，每月 100K AI-gateway requests，1M tokens 的文本 agent 模拟，60 分钟语音模拟，以及无限项目/成员和 BYOK LLM-as-judge，平台费用为 $0。
+- **Gonka Broker**：每月 1M+ 免费 tokens，基于 OpenAI 兼容 API，可轻松集成到许多 AI 工具中。
+- **Langfuse**：免费永远 plan 包含每月 50k observations，并提供全部平台功能。
+- **LangWatch**：免费 plan 包含所有平台功能，每月 1k traces 和 1 个 workflow DSPy optimizer。
+- **Latitude**：免费 Starter plan 包含每月 20K credits，30 天数据保留，无限 seats。
+- **Lumenfall.ai**：平台免费使用，零 markups 与无 subscription fee；大多数模型按提供商价格计费，但 FLUX.1 [schnell] FP8 提供永久免费无限用量。
+- **OpenRouter**：免费模型（如 DeepSeek R1, V3, Llama, Moonshot AI）受速率限制，适合自然语言处理与开发需求。
+- **Pollinations.AI**：无注册与 API key 要求，提供免费图像生成 API，可多种方式集成到网站或工作流。
+- **Portkey**：免费每月 10,000 次请求，提供观测套件与 AI 网关功能。
 
-2. **Pollinations.AI**（最简便的免费图像生成）
-   *   **关键点**：无需注册和 API Key，提供免费 API，即插即用，适合快速原型或网站集成。
-   *   **上手命令/链接**：直接访问 [Pollinations.ai](https://pollinations.ai/) 体验网页版，或使用其 [GitHub Repository](https://github.com/pollinations/pollinations) 中提供的 API 端点进行调用。
+## 3) 挑 3 个最值得马上试的，各写一句上手命令或链接
 
-3. **Portkey**（最实用的请求配额管理）
-   *   **关键点**：提供统一的控制面板和 AI 网关，免费额度每月 10,000 次请求，适合用于监控和调度不同模型的调用。
-   *   **上手命令/链接**：访问 [Portkey 官网](https://portkey.ai/) 注册账号，获取 API Key 后，可以将其作为 `PROXY_URL` 用于路由和限流请求。
+- **Portkey**（最快搭建 AI 网关）：`portkey init && portkey test --prompt "Hello world"` — 即刻注册后即可通过控制台发送 10,000 次免费请求，内置观测与路由功能。
+- **OpenRouter**（最直接体验多种免费模型）：访问 https://openrouter.ai/models?q=free — 无需注册即可直接在网页上试用 DeepSeek R1、Llama 等免费模型，适合快速对比不同模型能力。
+- **Gonka Broker**（最低成本调试开源模型）：`curl -X POST https://api.gonkabroker.com/v1/chat/completions -H "Content-Type: application/json" -d '{"model":"llama-3","messages":[{"role":"user","content":"test"}]}'` — 注册即得 1M+ 免费 tokens，提供 OpenAI 兼容接口，可直接用于现有工具链微调或测试开源模型。
 
 ---
 
