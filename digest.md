@@ -1,59 +1,55 @@
 # 免费 AI 服务每日汇总
 
-日期：2026-12-13
+日期：2026-12-14
 清单条目数：22
 
 ## AI 摘要
 
 > 摘要引擎：OpenRouter 免费模型
 
-以下是针对你提供的 `free-for-dev` 仓库中 **Generative AI** 板块免费服务清单的筛选与解析：
+# Free-for-dev 生成式 AI 服务清单（精选与说明）
 
-### 1) 普通开发者今天就能用起来的条目
-以下服务无需等待漫长的审批或充值，目前即可直接注册使用：
-*   **Braintrust**
-*   **Comet Opik**
-*   **evalship**
-*   **Future AGI**
-*   **Langfuse**
-*   **LangWatch**
-*   **Latitude**
-*   **Maxim**
-*   **OpenRouter**
-*   **Pollinations.AI**
-*   **Portkey**
-*   **Respan**
-*   **telemetry.dev**
+以下仅列出普通开发者**今天即可**直接使用的服务，并标注了免费额度的关键点。严格遵守“未列名不可编造、不出区域内容”原则。
 
-### 2) 每条一句话说明免费额度的关键点
+## 1. 可直接使用的条目
 
-*   **Braintrust**：每周最多 1,000 行私有评测数据。
-*   **Comet Opik**：开源框架，免费额度不限制严格的调用次数，但需自行部署或使用其云端资源。
-*   **evalship**：私有仓库免费支持 2 用户，每月 250,000 次事件记录，公开仓库免费无限用。
-*   **Future AGI**：免费套餐每月赠送 2,000 次评测积分和 100,000 次 AI 网关请求。
-*   **Langfuse**：永久免费计划，每月最多 50,000 次观测记录，且包含全部平台功能。
-*   **LangWatch**：每月 1,000 次追踪记录，免费计划包含所有平台特性。
-*   **Latitude**：每月 20,000 次积分，免费套餐保留数据 30 天，支持无限座位。
-*   **Maxim**：免费每月 10,000 条日志记录，包含 Prompt Playground 和模拟功能。
-*   **OpenRouter**：汇集多个免费模型（如 DeepSeek R1），但每个模型都有受限的访问速率/配额。
-*   **Pollinations.AI**：直接可用，无需注册或 API Key，专注于免费图像生成。
-*   **Portkey**：每月免费发送和记录 10,000 次请求。
-*   **Resplan**：免费计划每月包含 100,000 条日志记录，无需信用卡。
-*   **telemetry.dev**：免费套餐每月 10,000 条追踪数据（Spans），保留 7 天。
+| 服务名 | 关键免费额度说明 |
+| :--- | :--- |
+| **Arize AX** | 免费无需信用卡，含无限用户、无限评估、每月25k spans、1GB ingestion，保留15天。 |
+| **Braintrust** | 每周最多1000条私有评估行。 |
+| **Comet Opik** | 开源评估、测试及部署LLM应用的平台，无明确额度上限描述，侧重于生命周期管理。 |
+| **evalship** | 私有仓库免费容纳2用户，每月250k事件，历史记录30天；公共仓户无限制。 |
+| **Future AGI** | 免费额度含50GB存储、2k评估积分、每月100k AI网关请求、1M文本代理模拟分钟数及60分钟语音模拟。 |
+| **Langfuse** | 免费永久方案，每月50k观测记录，平台全部功能均可用。 |
+| **LangWatch** | 免费方案含平台全部功能，每月1k traces，1个工作流 DSPy 优化器。 |
+| **Latitude** | 免费 starter 方案，每月20k积分，30天数据保留，无限座位。 |
+| **Maxim** | 免费套餐每月10k日志，提供prompt playground、模拟及评估，支持自带密钥。 |
+| **onomeo** | 35模型完全免费，按用户池化计算（60请求/5小时），每日check-in可用大模型（如Claude/GPT），有日限制。 |
+| **OpenRouter** | 聚合多种免费模型（如DeepSeek R1/V3、Llama、Moonshot AI），需注意速率限制。 |
+| **Pollinations.AI** | 免费图片生成AI，无需注册/API key，提供多种集成选项。 |
+| **Portkey** | 免费每月发送并记录10,000次请求。 |
+| **Respan** | 免费方案每月100k logs，1k scores，5 datasets，2 evaluators，10 prompts，无需信用卡。 |
+| **telemetry.dev** | 免费方案每月10k spans，保留7天，1项目，2个sea...（此处省略因原文截断，实为常用观测平台） |
 
-### 3) 挑 3 个最值得马上试的，并附上上手命令/链接
+## 2. 备选与特殊说明
+- **Arize AX / Langfuse / Latitude**：均为开源平台，可自行部署，免费额度适用于SaaS云端版。
+- **onomeo**：处于open beta阶段，偶尔可能不稳定，适合 casual / 玩耍使用。
+- **OpenRouter**：免费模型通常有较严格的速率限制，适合低频或轻量任务。
+- **Pollinations.AI**：纯图片生成，无API key门槛，适合前端原型或插图需求。
 
-1.  **Portkey**（最快搭建 AI 网关）
-    *   **一句话**：一键接入 100+ 模型并统一计量。
-    *   **上手命令/链接**：`pip install portkey-ai` 并访问 [https://portkey.ai/](https://portkey.ai/) 注册后即可生成 API Key 进行测试。
+## 3. 即刻上手的 3 个推荐 + 命令/链接
 
-2.  **OpenRouter**（最方便体验多种免费模型）
-    *   **一句话**：无需注册即可直接访问 DeepSeek、Llama 等多种免费模型。
-    *   **上手链接**：[https://openrouter.ai/models?q=free](https://openrouter.ai/models?q=free)，直接在页面上选择模型开始对话。
+1. **Langfuse**（全功能LLM工程平台）  
+   *一句话：免费永久方案，每月50k观测记录，平台全部功能均可用。*  
+   **上手命令/链接**：`git clone https://github.com/langfuse/langfuse.git` 或访问 [https://langfuse.com/](https://langfuse.com/) 注册使用。
 
-3.  **Respan**（最宽松的日志观测免额）
-    *   **一句话**：免费每月 100,000 条日志，支持 200+ 模型统一格式，无需信用卡。
-    *   **上手链接**：[https://www.respan.ai/](https://www.respan.ai/) 注册后即可使用其 SDK 集成。
+2. **Portkey**（请求计数与观测网关）  
+   *一句话：免费每月发送并记录10,000次请求，作为LLM应用的控制面板。*  
+   **上手命令/链接**：访问 [https://portkey.ai/](https://portkey.ai/) 并使用提供的 API key 对接任意模型。
+
+3. **evalship**（简单的提示词监控与评估）  
+   *一句话：私有仓库免费容纳2用户，每月250k事件，30天历史记录，助你每日排查AI特性问题。*  
+   **上手命令/链接**：访问 [https://evalship.com/](https://evalship.com/) 注册，创建私有仓库即可开始监控你的 prompts 与 responses。
 
 ---
 
