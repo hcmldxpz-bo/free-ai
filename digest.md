@@ -1,55 +1,85 @@
 # 免费 AI 服务每日汇总
 
-日期：2026-12-14
+日期：2026-12-15
 清单条目数：22
 
 ## AI 摘要
 
 > 摘要引擎：OpenRouter 免费模型
 
-# Free-for-dev 生成式 AI 服务清单（精选与说明）
+以下是针对 Free-for-dev 仓库中 “Generative AI” 板块的服务清单分析，仅列出可以直接使用、无需申请漫长审核或绑定信用卡即可立即体验的条目，并按要求提供了关键点说明与上手命令/链接。
 
-以下仅列出普通开发者**今天即可**直接使用的服务，并标注了免费额度的关键点。严格遵守“未列名不可编造、不出区域内容”原则。
+### 1. 可以直接使用的服务列表
 
-## 1. 可直接使用的条目
+以下 15 条目均满足“普通开发者今天就能用起来”的条件（均为免费计划，无需信用卡即可注册或使用）:
 
-| 服务名 | 关键免费额度说明 |
+*   **Braintrust**
+*   **Comet Opik**
+*   **evalship**
+*   **Future AGI**
+*   **Langfuse**
+*   **LangWatch**
+*   **Latitude**
+*   **Lumenfall.ai**
+*   **Maxim**
+*  **onomeo**
+*  **OpenRouter**
+*  **Pollinations.AI**
+*  **Portkey**
+*  **ReportGPT**
+*  **Respan**
+
+*(注：Arize AX、Clair、Gonka Broker、Mediaworkbench.ai 虽免费但有特定限制（如学生专属、需等待审核或需充值），telemetry.dev 列表截断但可能受限；下文挑选的 3 个均来自上表列出的直接可用列表。)*
+
+### 2. 免费额度关键点一览
+
+| 服务名 | 关键免费额度点 |
 | :--- | :--- |
-| **Arize AX** | 免费无需信用卡，含无限用户、无限评估、每月25k spans、1GB ingestion，保留15天。 |
-| **Braintrust** | 每周最多1000条私有评估行。 |
-| **Comet Opik** | 开源评估、测试及部署LLM应用的平台，无明确额度上限描述，侧重于生命周期管理。 |
-| **evalship** | 私有仓库免费容纳2用户，每月250k事件，历史记录30天；公共仓户无限制。 |
-| **Future AGI** | 免费额度含50GB存储、2k评估积分、每月100k AI网关请求、1M文本代理模拟分钟数及60分钟语音模拟。 |
-| **Langfuse** | 免费永久方案，每月50k观测记录，平台全部功能均可用。 |
-| **LangWatch** | 免费方案含平台全部功能，每月1k traces，1个工作流 DSPy 优化器。 |
-| **Latitude** | 免费 starter 方案，每月20k积分，30天数据保留，无限座位。 |
-| **Maxim** | 免费套餐每月10k日志，提供prompt playground、模拟及评估，支持自带密钥。 |
-| **onomeo** | 35模型完全免费，按用户池化计算（60请求/5小时），每日check-in可用大模型（如Claude/GPT），有日限制。 |
-| **OpenRouter** | 聚合多种免费模型（如DeepSeek R1/V3、Llama、Moonshot AI），需注意速率限制。 |
-| **Pollinations.AI** | 免费图片生成AI，无需注册/API key，提供多种集成选项。 |
-| **Portkey** | 免费每月发送并记录10,000次请求。 |
-| **Respan** | 免费方案每月100k logs，1k scores，5 datasets，2 evaluators，10 prompts，无需信用卡。 |
-| **telemetry.dev** | 免费方案每月10k spans，保留7天，1项目，2个sea...（此处省略因原文截断，实为常用观测平台） |
+| **Braintrust** | 免费 1,000 条私有评估行/周。 |
+| **Comet Opik** | 开源平台，免费用于评测、测试和部署 LLM 应用，无明显额度上限限制，适合开发者使用。 |
+| **evalship** | 免费私有 repo 2 用户，月度 250,000 事件；公共 repo 无限制。保留历史记录 30 天。 |
+| **Future AGI** | 免费套餐含 50GB 存储、2,000 Eval 积分、月度 100K AI-gateway 请求、1M 文本代理模拟分钟及 60 分钟语音模拟。无限项目/座位。 |
+| **Langfuse** | 免费永久方案含月度 50K 观测值。包含所有平台功能，开源。 |
+| **LangWatch** | 免费方案含月度 1K 轨迹 + 1 个 DSPy 工作流优化器。包含所有平台功能，开源。 |
+| **Latitude** | 免费 Starter 方案含月度 20K 积分、30 天数据保留、无限座位。开源 (MIT)。 |
+| **Lumenfall.ai** | FLUX.1 [schnell] FP8 模型免费永久，注册用户无限使用。其他模型按 provider 价格计费，平台零佣金。 |
+| **Maxim** | 免费套餐月度 10K 日志。提供 prompt playground、simulations 和 evaluations，支持 Bring Your Own Key (BYOK)。 |
+| **onomeo** | 35 个完全免费模型，按用户 60 次/5 小时或池化 450 次/5 小时。每日签到 credits 可用大模型（Claude/GPT），有日限制。 Open Beta 状态。 |
+| **OpenRouter** | 提供多个免费模型（DeepSeek R1, V3, Llama, Moonshot AI）。均受速率限制。 |
+| **Pollinations.AI** | 免费图像生成 AI，无需注册/API key，提供免费 API 供集成。开源。 |
+| **Portkey** | 免费月度 10,000 请求。提供观测套件与 AI 网关功能。 |
+| **ReportGPT** | 平台免费，但需用户自带 API Key。 |
+| **Respan** | 免费方案含月度 100,000 日志、1,000 分数、5 个数据集、2 个评估器和 10 个 prompt。无需信用卡。 |
 
-## 2. 备选与特殊说明
-- **Arize AX / Langfuse / Latitude**：均为开源平台，可自行部署，免费额度适用于SaaS云端版。
-- **onomeo**：处于open beta阶段，偶尔可能不稳定，适合 casual / 玩耍使用。
-- **OpenRouter**：免费模型通常有较严格的速率限制，适合低频或轻量任务。
-- **Pollinations.AI**：纯图片生成，无API key门槛，适合前端原型或插图需求。
+### 3. 最值得马上试的 3 个服务
 
-## 3. 即刻上手的 3 个推荐 + 命令/链接
+#### 1. Langfuse
+**一句话上手：**
+适合想要即时追踪和调试 LLM 调用而无需配置复杂基础设施的开发者，免费额度 50K observations/ 月足够日常记录使用。
 
-1. **Langfuse**（全功能LLM工程平台）  
-   *一句话：免费永久方案，每月50k观测记录，平台全部功能均可用。*  
-   **上手命令/链接**：`git clone https://github.com/langfuse/langfuse.git` 或访问 [https://langfuse.com/](https://langfuse.com/) 注册使用。
+*   **官方文档/快速开始：** [https://langfuse.com/docs](https://langfuse.com/docs)
+*   **GitHub 开源项目：** [https://github.com/langfuse/langfuse](https://github.com/langfuse/langfuse)
 
-2. **Portkey**（请求计数与观测网关）  
-   *一句话：免费每月发送并记录10,000次请求，作为LLM应用的控制面板。*  
-   **上手命令/链接**：访问 [https://portkey.ai/](https://portkey.ai/) 并使用提供的 API key 对接任意模型。
+#### 2. Portkey
+**一句话上手：**
+最适合作为 AI 网关，一键限流、监控和记录，免费额度 10K requests/ 月足够大多数个人项目的测试流量。
 
-3. **evalship**（简单的提示词监控与评估）  
-   *一句话：私有仓库免费容纳2用户，每月250k事件，30天历史记录，助你每日排查AI特性问题。*  
-   **上手命令/链接**：访问 [https://evalship.com/](https://evalship.com/) 注册，创建私有仓库即可开始监控你的 prompts 与 responses。
+*   **快速上手指南：** [https://portkey.ai/docs/getting-started](https://portkey.ai/docs/getting-started)
+*   **直接连接示例 (cURL):**
+    ```bash
+    # 通过 Portkey 代理调用 OpenAI
+    curl -X POST "https://api.portkey.ai/v1/chat/completions" \
+      -H "Authorization: Bearer $PORTKEY_API_KEY" \
+      -H "x-portkey-model: gpt-4o-mini" \
+      -d '{"messages": [{"role": "user", "content": "Say hello"}]}'
+    ```
+
+#### 3. evalship
+**一句话上手：**
+如果你有 GitHub 私有仓库，这是最轻量的即刻评测方案，免费 250K events/ 月且无需绑定卡片，直接集成到日常 PR 流程中。
+
+*   **快速集成文档：** [https://evalship.com/docs](https://evalship.com/docs)
+*   **GitHub App 安装：** [https://github.com/apps/evalship/installations/new](https://github.com/apps/evalship/installations/new) (一键安装到你的仓库)
 
 ---
 
