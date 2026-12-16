@@ -1,18 +1,16 @@
 # 免费 AI 服务每日汇总
 
-日期：2026-12-15
-清单条目数：22
+日期：2026-12-16
+清单条目数：23
 
 ## AI 摘要
 
 > 摘要引擎：OpenRouter 免费模型
 
-以下是针对 Free-for-dev 仓库中 “Generative AI” 板块的服务清单分析，仅列出可以直接使用、无需申请漫长审核或绑定信用卡即可立即体验的条目，并按要求提供了关键点说明与上手命令/链接。
+根据提供的列表，以下是针对普通开发者可用性、免费额度关键点以及三个推荐服务的中文解答：
 
-### 1. 可以直接使用的服务列表
-
-以下 15 条目均满足“普通开发者今天就能用起来”的条件（均为免费计划，无需信用卡即可注册或使用）:
-
+### 1. 普通开发者今天就能用起来的条目
+以下条目满足普通开发者立即使用的条件（无需复杂审核、无需实名或特定资格）：
 *   **Braintrust**
 *   **Comet Opik**
 *   **evalship**
@@ -21,65 +19,52 @@
 *   **LangWatch**
 *   **Latitude**
 *   **Lumenfall.ai**
-*   **Maxim**
-*  **onomeo**
-*  **OpenRouter**
-*  **Pollinations.AI**
-*  **Portkey**
-*  **ReportGPT**
-*  **Respan**
-
-*(注：Arize AX、Clair、Gonka Broker、Mediaworkbench.ai 虽免费但有特定限制（如学生专属、需等待审核或需充值），telemetry.dev 列表截断但可能受限；下文挑选的 3 个均来自上表列出的直接可用列表。)*
+*   **OpenRouter**
+*   **Pollinations.AI**
+*   **Portkey**
+*   **Respan**
 
 ### 2. 免费额度关键点一览
-
-| 服务名 | 关键免费额度点 |
-| :--- | :--- |
-| **Braintrust** | 免费 1,000 条私有评估行/周。 |
-| **Comet Opik** | 开源平台，免费用于评测、测试和部署 LLM 应用，无明显额度上限限制，适合开发者使用。 |
-| **evalship** | 免费私有 repo 2 用户，月度 250,000 事件；公共 repo 无限制。保留历史记录 30 天。 |
-| **Future AGI** | 免费套餐含 50GB 存储、2,000 Eval 积分、月度 100K AI-gateway 请求、1M 文本代理模拟分钟及 60 分钟语音模拟。无限项目/座位。 |
-| **Langfuse** | 免费永久方案含月度 50K 观测值。包含所有平台功能，开源。 |
-| **LangWatch** | 免费方案含月度 1K 轨迹 + 1 个 DSPy 工作流优化器。包含所有平台功能，开源。 |
-| **Latitude** | 免费 Starter 方案含月度 20K 积分、30 天数据保留、无限座位。开源 (MIT)。 |
-| **Lumenfall.ai** | FLUX.1 [schnell] FP8 模型免费永久，注册用户无限使用。其他模型按 provider 价格计费，平台零佣金。 |
-| **Maxim** | 免费套餐月度 10K 日志。提供 prompt playground、simulations 和 evaluations，支持 Bring Your Own Key (BYOK)。 |
-| **onomeo** | 35 个完全免费模型，按用户 60 次/5 小时或池化 450 次/5 小时。每日签到 credits 可用大模型（Claude/GPT），有日限制。 Open Beta 状态。 |
-| **OpenRouter** | 提供多个免费模型（DeepSeek R1, V3, Llama, Moonshot AI）。均受速率限制。 |
-| **Pollinations.AI** | 免费图像生成 AI，无需注册/API key，提供免费 API 供集成。开源。 |
-| **Portkey** | 免费月度 10,000 请求。提供观测套件与 AI 网关功能。 |
-| **ReportGPT** | 平台免费，但需用户自带 API Key。 |
-| **Respan** | 免费方案含月度 100,000 日志、1,000 分数、5 个数据集、2 个评估器和 10 个 prompt。无需信用卡。 |
+*   **Arize AX**：25k spans、1GB ingestion/月，15天留存，无需信用卡。
+*   **Braintrust**：每周 1,000 条私有评测行。
+*   **Clinical AI**：学生专属/专业套免费试用，普通开发者不可用。
+*   **Comet Opik**：开源项目，具体免费额度请见官方文档。
+*   **evalship**：私有仓库 2 用户免费，月 250,000 事件；公开仓库免费。
+*   **Future AGI**：50GB 存储、2K 评测积分/月、100K AI网关请求/月，支持 BYOK（自带密钥）。
+*   **Gonka Broker**：1M+ 免费 tokens/月，OpenAI 兼容接口。
+*   **Langfuse**：50k observations/月，功能全部开放，永久免费。
+*   **LangWatch**：1k traces/月，功能全部开放，包含 DSPy 优化器。
+*   **Latitude**：20K credits/月，30天留存，无限座位。
+*   **Lumenfall.ai**：FLUX.1 [schnell] FP8 模型免费永久无限使用，其他模型按提供方价格计费。
+*   **Maxim**：10k monthly logs，支持自带密钥 (BYOK) 的 playground 与评测。
+*   **Mediaworkbench.ai**：100,000 免费 words，用于 Azure/OpenAI/DeepSeek/Gemini。
+*   **onomeo**：35 模型免费，每用户 60 requests / 5 小时（池化 450 / 5 小时），每日大模型额度有限。
+*   **OpenRouter**：提供 DeepSeek R1, V3, Llama 等免费模型，有速率限制。
+*   **Pollinations.AI**：免费图像生成 API，无需注册/密钥。
+*   **Portkey**：月 10,000 次请求免费。
+*   **ReportGPT**：平台免费，需自带 API key。
+*   **Respan**：100,000 logs、1,000 scores/月，无需信用卡。
+*   **telemetry.dev**：10,000 spans/月，7天留存（文本截断）。
 
 ### 3. 最值得马上试的 3 个服务
 
 #### 1. Langfuse
-**一句话上手：**
-适合想要即时追踪和调试 LLM 调用而无需配置复杂基础设施的开发者，免费额度 50K observations/ 月足够日常记录使用。
+**一句话上手**：
+拥有永久免费且功能齐全的观测平台，只需注册即可获得 50k observations/月，无需信用卡，立即用于调试和迭代 LLM 应用。
 
-*   **官方文档/快速开始：** [https://langfuse.com/docs](https://langfuse.com/docs)
-*   **GitHub 开源项目：** [https://github.com/langfuse/langfuse](https://github.com/langfuse/langfuse)
+**访问链接**：https://langfuse.com/
 
-#### 2. Portkey
-**一句话上手：**
-最适合作为 AI 网关，一键限流、监控和记录，免费额度 10K requests/ 月足够大多数个人项目的测试流量。
+#### 2. evalship
+**一句话上手**：
+免费额度月达 250,000 事件，专为私有仓库（2用户）或公开仓库设计，是每日排查 AI 提示词和响应问题的轻量级监控工具。
 
-*   **快速上手指南：** [https://portkey.ai/docs/getting-started](https://portkey.ai/docs/getting-started)
-*   **直接连接示例 (cURL):**
-    ```bash
-    # 通过 Portkey 代理调用 OpenAI
-    curl -X POST "https://api.portkey.ai/v1/chat/completions" \
-      -H "Authorization: Bearer $PORTKEY_API_KEY" \
-      -H "x-portkey-model: gpt-4o-mini" \
-      -d '{"messages": [{"role": "user", "content": "Say hello"}]}'
-    ```
+**访问链接**：https://evalship.com
 
-#### 3. evalship
-**一句话上手：**
-如果你有 GitHub 私有仓库，这是最轻量的即刻评测方案，免费 250K events/ 月且无需绑定卡片，直接集成到日常 PR 流程中。
+#### 3. Portkey
+**一句话上手**：
+提供月 10,000 次请求的免费额度，作为 Gen AI 应用的观测套件和 AI 网关，帮助控制与记录流量，无需信用卡即可开始使用。
 
-*   **快速集成文档：** [https://evalship.com/docs](https://evalship.com/docs)
-*   **GitHub App 安装：** [https://github.com/apps/evalship/installations/new](https://github.com/apps/evalship/installations/new) (一键安装到你的仓库)
+**访问链接**：https://portkey.ai/
 
 ---
 
@@ -106,4 +91,5 @@
 - Respan — https://www.respan.ai/ — LLM observability and gateway with one format for 200+ models. The free plan includes 100,000 logs, 1,000 scores, five datasets, two evaluators and ten prompts per month, with no credit card required.
 - telemetry.dev — https://telemetry.dev — Observability for AI/LLM apps built on OpenTelemetry. Traces model calls and tool steps with tokens, cost, latency and errors; send OTLP over HTTP from any language or use the TypeScript SDKs. Free plan includes 10,000 spans/month, 7-day retention, 1 project and 2 seats, no credit card.
 - Transcript LOL — https://transcript.lol/ — Converts audio or video to text using AI. Generates summaries and other insights using LLMs. The free tier includes 2 transcriptions per day. You can upload files, record voice notes, or use links from YouTube, Instagram etc. The free version also supports WhatsApp, Telegram and importing files directly from cloud storages - Google Drive, Dropbox, Box and OneDrive. No API key needed. Sign up and ready to use. Also has apps for mobiles, desktops and chromebooks.
+- Weflayr — https://weflayr.com/ — Tracks AI cost and margin per customer for LLM apps. The SDK records the calls you make to OpenAI, Anthropic, Google and other providers, and this cost observability is always free. The OpenAI-compatible gateway is also free when you use your own provider API keys.
 - Zenable — https://zenable.io — Instantly auto-fix outputs from tools like Cursor, Windsurf, and Copilot to meet your company's quality and compliance standards using guardrails built with Policy as Code. The free tier includes 100 tools calls per day to the MCP server and 25 free automated pull request reviews per day via the GitHub App.
