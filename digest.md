@@ -1,45 +1,62 @@
 # 免费 AI 服务每日汇总
 
-日期：2026-12-20
+日期：2026-12-21
 清单条目数：23
 
 ## AI 摘要
 
 > 摘要引擎：OpenRouter 免费模型
 
+以下是对 free-for-dev "Generative AI" 板块的筛选与整理，按您的要求使用简体中文回答。
+
 ### 1) 普通开发者今天就能用起来的条目
-以下条目均无需申请漫长审批，注册后即可直接使用：
-- **Braintrust**
-- **evalship**
-- **Future AGI**
-- **Langfuse**
-- **LangWatch**
-- **Latitude**
-- **OpenRouter**
-- **Pollinations.AI**
-- **Portkey**
-- **Respan**
+以下 12 个条目可以在无需信用卡或复杂审核的情况下，立即开始使用或快速上手：
 
-### 2) 关键免费额度一览（一行概括）
-- **Braintrust**：每周 1,000 条私有评估行。
-- **evalship**：私有仓库免费 2 用户，月度 250,000 事件；公开仓库免费无限。
-- **Future AGI**：月度 2,000 评估积分，50GB 存储，100K AI网关请求。
-- **Langfuse**：永久免费 50K 观测记录，功能全开放。
-- **LangWatch**：月度 1K 轨迹，内置 1 个 DSPy 优化器。
-- **Latitude**：月度 20K 积分，30天留存，无限座位。
-- **OpenRouter**：免费模型（DeepSeek等）受速率限制，付费模型单独计费。
-- **Pollinations.AI**：免费图片生成 API，无需注册/密钥。
-- **Portkey**：月度 10,000 次请求。
-- **Respan**：月度 100,000 日志，1,000 评分，无需信用卡。
+*   **Arize AX**
+*   **Braintrust**
+*   **Comet Opik**
+*   **evalship**
+*   **Future AGI**
+*   **Langfuse**
+*   **Latitude**
+*   **Lumenfall.ai**
+*   **Maxim**
+*   **onomeo**
+*   **OpenRouter**
+*   **Pollinations.AI**
+*   **Portkey**
+*   **ReportGPT**
+*   **Respan**
+*   **telemetry.dev**
 
-### 3) 今日值得尝试的 3 个服务及上手命令/链接
+### 2) 每条一句话说明免费额度的关键点
 
-1. **Future AGI**
-   - **一句话上手**：点击[官网链接](https://futureagi.com)注册后，即可在免费 tier 中使用 2,000 评估积分和 100K AI网关请求进行 LLM 应用评测与观测。
-2. **Langfuse**
-   - **一句话上手**：克隆其[开源仓库](https://github.com/langfuse/langfuse)自部署，或直接使用免费云端账户，即可获得月度 50K 观测额度并开始调试 LLM 应用。
-3. **Respan**
-   - **一句话上手**：访问[官网链接](https://www.respan.ai/)注册后，使用提供的 API Key 即可免费发送月度 10,000 次请求，并接入 200+ 种不同的模型进行监控。
+*   **Arize AX**：免费无限用户和评估，每月 25k spans、1GB ingestion，15 天留存，无需信用卡。
+*   **Braintrust**：免费计划每周最多 1,000 条私有评估行。
+*   **Comet Opik**：开源评估与测试平台，免费额度覆盖评测、测试和生产流程。
+*   **evalship**：免费私有仓库供 2 位用户使用，每月 250,000 事件，30 天历史记录；公开仓库免费无限制。
+*   **Future AGI**：免费套餐每月 50GB 存储、2,000 评估积分、100k AI网关请求，并支持无限项目/成员。
+*   **Langfuse**：开源平台，免费永久方案每月 50k observations（观察），包含所有平台功能。
+*   **Latitude**：开源平台，免费 starter 方案每月 20k credits（积分），30 天数据保留，无限座位。
+*   **Lumenfall.ai**：平台免费使用零 markup，注册用户可无限使用 FLUX.1 [schnell] FP8 模型；其他模型按提供方价格计费。
+*   **Maxim**：免费每月 10k logs（日志），包含 prompt playground（提示词游乐场）和 simulations（模拟）功能，需自带 API Key (BYOK)。
+*   **onomeo**：提供一套密钥调用 dozens（几十）AI 模型，35 个模型完全免费（每用户 60 requests / 5 小时，池化 450 / 5 小时），每日检查积分可用 Claude/GPT 等大模型，有日限制。
+*   **OpenRouter**：汇聚多种免费模型（如 DeepSeek R1, V3, Llama），免费使用但受速率限制；同时提供付费模型供高级需求。
+*   **Pollinations.AI**：免费图像生成 AI，无需注册或 API Key，提供多种网站/工作流集成选项。
+
+### 3) 挑 3 个最值得马上试的，并写上手命令或链接
+
+*   **Pollinations.AI (最快，零门槛)**
+    *   **一句话**：无需注册即可直接使用的免费图像生成 API。
+    *   **上手命令/链接**：直接访问网页 [https://pollinations.ai/](https://pollinations.ai/) 或使用其简单的 HTTP API，无需 API Key 即可生成图片。
+
+*   **OpenRouter (最全，模型选择多)**
+    *   **一句话**：汇集了多种免费大模型（包括 DeepSeek, Llama 等）的统一接口。
+    *   **上手命令/链接**：访问 [https://openrouter.ai/models?q=free](https://openrouter.ai/models?q=free) 选择免费模型，或使用 OpenAI 兼容的格式调用：`curl -H "Authorization: Bearer YOUR_TOKEN" -H "Content-Type: application/json" -d '{"model":"openrouter/free-model-name","messages":[{"role":"user","content":"Hello"}]}' https://openrouter.ai/api/v1/chat/completions`
+
+*   **Langfuse (最适合代码集成与调试)**
+    *   **一句话**：开源 LLM 工程平台，免费额度足够日常调试和观测，无信用卡门槛。
+    *   **上手命令/链接**：访问 [https://langfuse.com/](https://langfuse.com/) 注册账户，或直接使用其 Python/SDK 集成：`pip install langfuse` 并按照文档配置密钥开始追踪您的 LLM 调用。
 
 ---
 
