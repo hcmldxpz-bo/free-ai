@@ -1,57 +1,62 @@
 # 免费 AI 服务每日汇总
 
-日期：2026-12-30
+日期：2026-12-31
 清单条目数：23
 
 ## AI 摘要
 
 > 摘要引擎：OpenRouter 免费模型
 
-以下是筛选出的免费服务清单，仅列出普通开发者今天即可直接使用的条目，并提供关键限额说明与上手命令/链接：
+以下是对 Free-for-dev "Generative AI" 板块的中文处理结果：
 
-### 1. 可直接使用的服务清单
+### 1. 普通开发者今天即可使用的条目
+以下条目均无需等待漫长的审批或积累额度即可立即使用，标有「无需信用卡」或有明确的免费额度门槛：
 
-- **Braintrust** (https://www.braintrustdata.com/)
-- **evalship** (https://evalship.com)
-- **Future AGI** (https://futureagi.com)
-- **Gonka Broker** (https://gonkabroker.com/)
-- **Langfuse** (https://langfuse.com/)
-- **LangWatch** (https://langwatch.ai)
-- **Latitude** (https://latitude.so)
-- **OpenRouter** (https://openrouter.ai/models?q=free)
-- **Pollinations.AI** (https://pollinations.ai/)
-- **Portkey** (https://portkey.ai/)
-- **Respan** (https://www.respan.ai/)
+*   **Arize AX**：免费 plan 包含无限用户和 evals，注册即送 25k spans。
+*   **Braintrust**：免费 plan 每周送 1,000 条私有 eval 行。
+*   **evalship**：免费 plan 1 个人私有仓库，每月 250,000 events，30 天历史记录。
+*   **Future AGI**：免费 tier 即时开通，包含 50GB 存储、2K eval credits。
+*   **Gonka Broker**：申请即得 1M+ 免费 tokens，直接当 OpenAI API 用。
+*   **Langfuse**：免费 forever plan，每月 50k observations，功能全开。
+*   **LangWatch**：免费 plan 送 1k traces/month，全部平台功能可用。
+*   **Latitude**：免费 Starter plan，每月 20K credits，无限座位。
+*   **OpenRouter**：无需注册即可访问多种免费模型（如 DeepSeek R1, V3, Llama）。
+*   **Pollinations.AI**：无需注册，直接使用免费图像生成 API。
+*   **Portkey**：免费送 10,000 requests / month。
+*   **Respan**：免费 plan 送 100,000 logs，无需信用卡。
+*   **telemetry.dev**：免费 plan 送 10,000 spans / month。
 
-*(注：其他条目或涉及特定群体（如学生、Azure/OpenAI专属）或需要等待开放的服务已在筛选中排除。)*
+> **注意**：其他条目如 ARLane、Lumenfall.ai、Mediaworkbench 等多为需用户自行注入 API Key（BYOK）的平台，或需等待审批/试用期，本次筛选以「即时可用」或「免费额度即送」为原则。
 
-### 2. 关键免费额度一句话概述
+### 2. 关键免费额度一句话说明
 
-- **Braintrust**：每周最多 1,000 条私有评估行。
-- **evalship**：免费私有仓库 2 用户，月度 250,000 事件，保留 30 天。
-- **Future AGI**：送 50GB 存储、2,000 评估积分，月度 100,000 次 AI 网关请求和 100 万文本代理模拟 token。
-- **Gonka Broker**：每月 100 万免费 Token，兼容 OpenAI 格式的 API。
-- **Langfuse**：永久免费，月度 50,000 次观测记录，功能全开放。
-- **LangWatch**：月度 1,000 轨迹，含 1 个 DSPy 工作流优化器。
-- **Latitude**：月度 20,000 积分，30 天数据保留，无限用户。
-- **OpenRouter**：提供多种免费模型（如 DeepSeek R1、Llama），有速率限制。
-- **Pollinations.AI**：无需注册即可使用的免费图像生成 API。
-- **Portkey**：每月最多发送 10,000 请求。
-- **Respan**：每月 100,000 日志，1,000 得分，无需信用卡。
+*   **Arize AX**：每月 25k spans，1GB ingestion，15 天留存，无需信用卡。
+*   **Braintrust**：每周 1,000 条私有 eval 行，核心 eval/playground 功能免费。
+*   **evalship**：1 个人私有仓库，每月 250k events，30 天历史记录，公开仓库免费无限。
+*   **Future AGI**：每月 2K eval credits + 50GB 存储，免费项目/席位无限，可自行搭建 BYOK LLM Judge。
+*   **Gonka Broker**：每月 1M+ 免费 tokens，兼容 OpenAI 格式，直接接入工具无额外配置。
+*   **Langfuse**：每月 50k observations，平台所有功能永久免费，开源可自建。
+*   **LangWatch**：每月 1k traces，全部平台功能开放，含 1 个 DSPy optimizer。
+*   **Latitude**：每月 20K credits，30 天数据留存，无限座位，开源 MIT 协议。
+*   **OpenRouter**：提供 DeepSeek R1/V3 等免费模型，有速率限制，适合调试和低频使用。
+*   **Pollinations.AI**：无需注册/API key，直接用于图像生成，支持网站/工作流集成。
+*   **Portkey**：每月 10,000 requests，含 observability 套件和 AI gateway。
+*   **Respan**：每月 100,000 logs，1,000 scores，无需信用卡，支持 200+ 模型统一格式。
+*   **telemetry.dev**：每月 10,000 spans，7 天留存，1 项目，2 个 sea（ likely "seats" 或类似单位），基于 OpenTelemetry。
 
-### 3. 最值得马上试的 3 个服务及上手命令/链接
+### 3. 最值得马上试的 3 个服务
 
-1. **Langfuse**（LLM 调试与观测）
-   - 上手命令：`pip install langfuse` 并按照界面提示将 `LANGFUSE_PUBLIC_KEY` 与 `LANGFUSE_SECRET_KEY` 填入环境变量，即可在代码中自动追踪 LLM 调用。
-   - 链接：https://langfuse.com/
+**① Portkey**（最快搞定请求计费与日志）
+*   **一句话**：免费送 10,000 requests/month，带观测套件，无需信用卡即可开始记录和监控你的 LLM 调用。
+*   **上手命令/链接**：`pip install portkey-ai` 后使用其 gateway，或直接访问 **[Portkey 官网](https://portkey.ai/)** 注册并获取免费 API Key。
 
-2. **OpenRouter**（聚合多种免费模型）
-   - 上手命令：使用 `openrouter` 作为代理，示例 `export OPENAI_API_KEY=sk-or-xxx`（替换为 OpenRouter 的密钥），然后使用 `openrouter.completion("deepseek/r1:free", "Hello")` 调用免费模型。
-   - 链接：https://openrouter.ai/models?q=free
+**② Langfuse**（最全的开源调试与观测平台）
+*   **一句话**：免费永久送 50k observations/month，功能涵盖调试、追踪、评估全部开放，支持一键部署。
+*   **上手命令/链接**：克隆仓库 `git clone https://github.com/langfuse/langfuse.git` 并自行部署，或访问 **[Langfuse 官网](https://langfuse.com/)** 注册免费账号。
 
-3. **Respan**（多模型统一格式与高额日志额度）
-   - 上手命令：获取 API Key 后直接使用标准 OpenAI 格式调用，示例 `curl -X POST https://api.respan.ai/v1/chat/completions -H "Content-Type: application/json" -d '{"model":"gpt-3.5-turbo","messages":[{"role":"user","content":"Tell me a joke"}]}'`。
-   - 链接：https://www.respan.ai/
+**③ OpenRouter**（最省钱的模型调试入口）
+*   **一句话**：无需注册即可访问 DeepSeek R1、V3 等免费模型，适合快速测试 prompts 和低成本的自然语言处理任务。
+*   **上手命令/链接**：直接访问 **[OpenRouter models 页面](https://openrouter.ai/models?q=free)** 选择免费模型开始请求，无需注册即可使用。
 
 ---
 
